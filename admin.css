@@ -1,0 +1,84 @@
+body {
+    font-family: Arial;
+    padding: 20px;
+    background: #f5f5f5;
+}
+
+#user-list {
+    margin-bottom: 20px;
+}
+
+.user-button {
+    display: block;
+    background: #ddd;
+    padding: 10px;
+    margin: 5px 0;
+    cursor: pointer;
+    border: none;
+    font-size: 16px;
+}
+
+#chat-area {
+    background: #fff;
+    border: 1px solid #ccc;
+    padding: 10px;
+}
+
+#chat-messages {
+    height: 300px;
+    overflow-y: auto;
+    background: #eee;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.date-divider {
+    text-align: center;
+    font-size: 13px;
+    color: #555;
+    margin: 15px 0;
+    background: #e0e0e0;
+    display: inline-block;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.chat-bubble {
+    max-width: 65%;
+    margin: 8px;
+    padding: 10px 12px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    word-wrap: break-word;
+    font-size: 14px;
+}
+
+.chat-bubble.user {
+    background-color: #d1ecf1;
+    /* Xanh nhạt */
+    border: 1px solid #17a2b8;
+    align-self: flex-start;
+    /* Bên trái */
+    margin-right: auto;
+}
+
+.chat-bubble.admin {
+    background-color: #f8d7da;
+    /* Đỏ nhạt */
+    border: 1px solid #dc3545;
+    align-self: flex-end;
+    /* Bên phải */
+    margin-left: auto;
+}
+
+
+.chat-bubble .text {
+    margin-bottom: 4px;
+}
+
+.chat-bubble .time {
+    font-size: 11px;
+    color: #888;
+    text-align: right;
+}

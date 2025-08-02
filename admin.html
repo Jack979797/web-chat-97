@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Chat</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+            background: #f0f0f0;
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        select,
+        input,
+        button {
+            margin: 5px;
+        }
+
+        #messages {
+            background: #fff;
+            padding: 10px;
+            height: 300px;
+            overflow-y: scroll;
+            border: 1px solid #ccc;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Admin Chat</h1>
+    <label for="user-select">Chọn người dùng:</label>
+    <select id="user-select"></select>
+    <div id="messages"></div>
+    <input type="text" id="admin-input" placeholder="Nhập tin nhắn..." />
+    <button id="admin-send">Gửi</button>
+
+    <script type="module" src="admin.js"></script>
+</body>
+
+</html>
